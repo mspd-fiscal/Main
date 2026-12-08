@@ -72,7 +72,7 @@ html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:
 .ld-pill{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--color-fg-muted);white-space:nowrap}
 .ld-pill b{color:var(--brand-ink);font-weight:700;margin-right:4px}
 main.ld{max-width:1320px;margin:0 auto;padding:22px max(16px,env(safe-area-inset-left,0px)) 44px}
-.ld-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.ld-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.ld-wide{grid-column:1/-1}
 @media (max-width:860px){.ld-grid{grid-template-columns:1fr}}
 .ld-card{position:relative;display:flex;flex-direction:column;background:var(--color-panel);border:1px solid var(--color-border-line);
   border-radius:14px;padding:26px 26px 20px;text-decoration:none;color:inherit;overflow:hidden;isolation:isolate;
@@ -120,9 +120,9 @@ main.ld{max-width:1320px;margin:0 auto;padding:22px max(16px,env(safe-area-inset
   <div>
    <span class="ld-kicker">Fiscal Policy Analysis</span>
    <h2><span class="nw">ติดตามสถานะการคลัง</span><span class="nw">ของประเทศ</span></h2>
-   <p><span class="nw">หนี้สาธารณะ · รายจ่าย ·</span> <span class="nw">รายได้ · รัฐวิสาหกิจ</span><br><span class="nw">จัดทำโดย</span><span class="nw">กลุ่มวิเคราะห์นโยบายการคลัง</span><br><span class="nw">กองยุทธศาสตร์และ</span><span class="nw">การวางแผนเศรษฐกิจมหภาค</span></p>
+   <p><span class="nw">หนี้สาธารณะ · ฐานะการคลัง ·</span> <span class="nw">รายจ่าย · รายได้ · รัฐวิสาหกิจ</span><br><span class="nw">จัดทำโดย</span><span class="nw">กลุ่มวิเคราะห์นโยบายการคลัง</span><br><span class="nw">กองยุทธศาสตร์และ</span><span class="nw">การวางแผนเศรษฐกิจมหภาค</span></p>
   </div>
-  <div class="ld-count"><span class="ld-pill"><b>4</b>แดชบอร์ด</span><span class="ld-pill"><b>🔒</b>เข้าถึงด้วยรหัสผ่าน</span></div>
+  <div class="ld-count"><span class="ld-pill"><b>5</b>แดชบอร์ด</span><span class="ld-pill"><b>🔒</b>เข้าถึงด้วยรหัสผ่าน</span></div>
  </div>
 </section>
 
@@ -174,6 +174,18 @@ main.ld{max-width:1320px;margin:0 auto;padding:22px max(16px,env(safe-area-inset
    <p class="ld-en">SOE Investment Dashboard</p>
    <p class="ld-desc"><span class="nw">ติดตามการเบิกจ่าย</span><span class="nw">งบลงทุนรัฐวิสาหกิจ</span> <span class="nw">จากข้อมูลของ สคร. และ กรว.</span></p>
    <ul class="ld-chips"><li>ภาพรวม</li><li>แนวโน้ม</li><li>สคร. เทียบ กรว.</li><li>รายรัฐวิสาหกิจ</li></ul>
+   <div class="ld-foot"><span class="ld-lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4.5" y="11" width="15" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 018 0V11"/></svg>ต้องใช้รหัสผ่าน</span><span class="ld-go">เปิดแดชบอร์ด <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </a>
+  <a class="ld-card ld-wide" style="--acc:var(--brand)" href="https://mspd-fiscal.github.io/Fiscal-Debt-Dashboard/" target="_blank" rel="noopener">
+   <div class="ld-top">
+    <span class="ld-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M6 17V11M10 17V7M14 17V13M18 17V5"/></svg></span>
+    <span class="ld-num">05</span>
+   </div>
+   <div class="ld-code">Fiscal Position &amp; Debt</div>
+   <h2><span class="nw">ฐานะทางการคลัง</span><span class="nw">และหนี้สาธารณะคงค้าง</span></h2>
+   <p class="ld-en">Fiscal Position (Cash Basis) and Public Debt Outstanding</p>
+   <p class="ld-desc"><span class="nw">ติดตามหนี้สาธารณะคงค้างจาก สบน.</span> <span class="nw">และฐานะการคลังตามระบบกระแสเงินสด</span><span class="nw">จาก สศค.</span> <span class="nw">รายเดือน รายไตรมาส และรายปี</span></p>
+   <ul class="ld-chips"><li>หนี้สาธารณะคงค้าง (สบน.)</li><li>ฐานะการคลังตามระบบกระแสเงินสด</li><li>ตารางไตรมาสพร้อมข้อความรายงาน</li></ul>
    <div class="ld-foot"><span class="ld-lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4.5" y="11" width="15" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 018 0V11"/></svg>ต้องใช้รหัสผ่าน</span><span class="ld-go">เปิดแดชบอร์ด <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
   </a>
  </div>
